@@ -1,0 +1,13 @@
+.mod-header-card {
+  margin-left: -16px;
+  margin-right: -16px;
+  padding: 20px 36px 20px;
+}
+div > mat-hint {
+  float: right;
+  width: 100%;
+  justify-content: flex-end;
+}
+div > mat-hint  + .mat-form-field-hint-spacer {
+  display: none;
+}

@@ -1,0 +1,147 @@
+{
+  "root": true,
+  "ignorePatterns": [
+    "projects/**/*"
+  ],
+  "settings": {
+    "boundaries/elements": [
+      {
+        "type": "core",
+        "pattern": "src/app/core/**"
+      },
+      {
+        "type": "shared",
+        "pattern": "src/app/shared/**"
+      },
+      {
+        "type": "feature",
+        "pattern": "src/app/mf-pol-favol/**"
+      },
+      {
+        "type": "app",
+        "pattern": "src/app/*.ts"
+      }
+    ],
+    "boundaries/ignore": [
+      "**/*.spec.ts"
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "*.ts"
+      ],
+      "plugins": [
+        "import"
+      ],
+      "parserOptions": {
+        "project": [
+          "tsconfig.json",
+          "e2e/tsconfig.json"
+        ],
+        "createDefaultProgram": true
+      },
+      "extends": [
+        "plugin:@angular-eslint/recommended",
+        "plugin:@angular-eslint/template/process-inline-templates",
+        "plugin:prettier/recommended"
+      ],
+      "rules": {
+        "@typescript-eslint/no-explicit-any": "error",
+        "import/no-cycle": "error",
+        "complexity": [
+          "error",
+          15
+        ],
+        "max-lines-per-function": [
+          "error",
+          120
+        ],
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              "../**/../**",
+              "../../*",
+              "../../../*",
+              "../../../../*"
+            ]
+          }
+        ],
+        "@angular-eslint/component-selector": [
+          "error",
+          {
+            "prefix": "fenix",
+            "style": "kebab-case",
+            "type": "element"
+          }
+        ],
+        "@angular-eslint/directive-selector": [
+          "error",
+          {
+            "prefix": "fenix",
+            "style": "camelCase",
+            "type": "attribute"
+          }
+        ]
+      }
+    },
+    {
+      "files": [
+        "src/app/**/*.ts"
+      ],
+      "plugins": [
+        "boundaries"
+      ],
+      "rules": {
+        "boundaries/element-types": [
+          "error",
+          {
+            "default": "disallow",
+            "rules": [
+              {
+                "from": "core",
+                "allow": [
+                  "core",
+                  "shared"
+                ]
+              },
+              {
+                "from": "shared",
+                "allow": [
+                  "shared"
+                ]
+              },
+              {
+                "from": "feature",
+                "allow": [
+                  "feature",
+                  "shared",
+                  "core"
+                ]
+              },
+              {
+                "from": "app",
+                "allow": [
+                  "app",
+                  "core",
+                  "shared"
+                ]
+              }
+            ]
+          }
+        ],
+        "boundaries/no-unknown": "error"
+      }
+    },
+    {
+      "files": [
+        "*.html"
+      ],
+      "extends": [
+        "plugin:@angular-eslint/template/recommended"
+      ],
+      "rules": {}
+    }
+  ]
+}

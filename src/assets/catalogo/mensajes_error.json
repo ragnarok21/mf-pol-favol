@@ -1,0 +1,3299 @@
+{
+  "message_catalog": [
+    {
+      "messageid": "501001",
+      "messagebody": "Debe ingresar un telÃ©fono celular.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501609",
+      "messagebody": "No existen registros que mostrar",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501002",
+      "messagebody": "El telÃ©fono celular ingresado no es vÃ¡lido.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501003",
+      "messagebody": "Formato de mail incorrecto.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501004",
+      "messagebody": "El mail ingresado no coincide.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501005",
+      "messagebody": "Debe ingresar mail.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501006",
+      "messagebody": "Debe reingresar mail.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501007",
+      "messagebody": "El Rut ingresado no es vÃ¡lido.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501008",
+      "messagebody": "Debe ingresar Rut",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501009",
+      "messagebody": "Debe ingresar Clave",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501010",
+      "messagebody": "Las claves ingresadas no coinciden",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501011",
+      "messagebody": "Tecla mayÃºsculas activada",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501012",
+      "messagebody": "Debe seleccionar al menos una empresa.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501013",
+      "messagebody": "Para agregar una cuenta a la Empresa, debe tener al menos una seleccionada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501014",
+      "messagebody": "Estimado Cliente, en estos momentos estÃ¡ pagina no se encuentra disponible. Lamentamos los inconvenientes que esto pueda ocasionarle. Por favor, intente mÃ¡s tarde o comunÃ­quese con nuestros ejecutivos al 600 637 3838. [Error = 500]",
+      "severity": "error"
+    },
+    {
+      "messageid": "501015",
+      "messagebody": "La clave no cumple las polÃ­ticas de seguridad.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501016",
+      "messagebody": "Estimado Cliente, en estos momentos no podemos atenderlo. Por favor, intente mÃ¡s tarde o comunÃ­quese con nuestros ejecutivos al 600 637 3838. [Error = 404]",
+      "severity": "error"
+    },
+    {
+      "messageid": "501017",
+      "messagebody": "Estimado Cliente, en estos momentos no podemos atenderlo. Por favor, intente mÃ¡s tarde o comunÃ­quese con nuestros ejecutivos al 600 637 3838. [Error = El Error no se encuentra catalogado]",
+      "severity": "error"
+    },
+    {
+      "messageid": "501018",
+      "messagebody": "La clave es invÃ¡lida.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501019",
+      "messagebody": "Estimado Cliente, la operaciÃ³n no fue completada.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501020",
+      "messagebody": "El Rut ingresado no fue encontrado en nuestros registros.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501021",
+      "messagebody": "Error al obtener la moneda de la cuenta.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501022",
+      "messagebody": "Debe Ingresar Clave",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501023",
+      "messagebody": "Clave Incompleta",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501024",
+      "messagebody": "Los datos ingresados no son correctos. Recuerde que al tercer intento fallido su clave serÃ¡ bloqueada. Por favor intente nuevamente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501025",
+      "messagebody": "PaÃ­s no puede superar los 35 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501026",
+      "messagebody": "El tipo de cuenta debe ser igual a la cuenta cargo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501027",
+      "messagebody": "La moneda debe ser del mismo tipo que la cuenta Cargo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501028",
+      "messagebody": "CÃ³digo IBAN debe ser de 35 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501029",
+      "messagebody": "CÃ³digo IBAN no vÃ¡lido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501030",
+      "messagebody": "CÃ³digo postal debe ser numÃ©rico",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501031",
+      "messagebody": "CÃ³digo postal no puede superar los 10 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501032",
+      "messagebody": "CÃ³digo no debe exceder los 11 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501033",
+      "messagebody": "La Serie Final no debe ser menor que la Serie Inicial.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501034",
+      "messagebody": "Cuenta entre bancos no puede superar los 30 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501035",
+      "messagebody": "Cuenta supera los 12 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501036",
+      "messagebody": "Debe ingresar paÃ­s",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501037",
+      "messagebody": "Debe ingresar cÃ³digo ABA",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501038",
+      "messagebody": "Debe ingresar cÃ³digo IBAN",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501039",
+      "messagebody": "Debe ingresar un cÃ³digo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501040",
+      "messagebody": "Debe ingresar cuenta intermediario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501041",
+      "messagebody": "Debe ingresar direcciÃ³n de beneficiario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501042",
+      "messagebody": "Debe ingresar informaciÃ³n para el beneficiario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501043",
+      "messagebody": "Debe ingresar nombre de instituciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501044",
+      "messagebody": "Debe ingresar referencia",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501045",
+      "messagebody": "Debe ingresar tasa interÃ©s",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501046",
+      "messagebody": "Debe ingresar un beneficiario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501047",
+      "messagebody": "Debe ingresar un destinatario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501048",
+      "messagebody": "Debe ingresar un monto",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501049",
+      "messagebody": "Debe ingresar un monto vÃ¡lido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501050",
+      "messagebody": "Debe ingresar un RUT",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501051",
+      "messagebody": "Debe ingresar un RUT vÃ¡lido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501052",
+      "messagebody": "Debe ingresar un tipo de cambio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501053",
+      "messagebody": "Debe ingresar un tipo de cambio mayor que cero",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501054",
+      "messagebody": "Debe ingresar una cuenta",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501055",
+      "messagebody": "Debe ingresar una fecha de vencimiento",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501056",
+      "messagebody": "Debe ingresar valor numÃ©rico",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501057",
+      "messagebody": "Debe seleccionar tipo de instrucciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501058",
+      "messagebody": "Destinatario no puede superar los 35 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501059",
+      "messagebody": "DirecciÃ³n no puede superar los 80 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501060",
+      "messagebody": "El archivo seleccionado no cumple las pÃ³liticas de Upload (tamaÃ±o mÃ¡ximo 1 MB, puede contener virus o palabras inapropiadas)",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501061",
+      "messagebody": "El monto ingresado no debe superar las 15 cifras",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501062",
+      "messagebody": "El Tipo de Cambio no debe exceder las 15 cifras",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501063",
+      "messagebody": "El valor debe ser positivo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501064",
+      "messagebody": "El valor debe tener solo un entero y dos decimales",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501065",
+      "messagebody": "Error al subir el archivo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501066",
+      "messagebody": "Fecha de vencimiento debe ser mayor a la fecha de ejecuciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501067",
+      "messagebody": "GarantÃ­a de crÃ©dito no puede superar los 80 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501068",
+      "messagebody": "Los datos ingresados superan los 35 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501069",
+      "messagebody": "La referencia supera los 80 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501070",
+      "messagebody": "NÂ° de cuenta no puede superar los 34 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501071",
+      "messagebody": "Nombre de instituciÃ³n no puede superar los 35 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501072",
+      "messagebody": "RUT no puede superar los 10 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501073",
+      "messagebody": "Se deben seleccionar todos los apoderados que autorizan el documento",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501074",
+      "messagebody": "Tasa de interÃ©s no debe superar dos enteros",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501075",
+      "messagebody": "El servicio no puede ser borrado ya que estÃ¡ siendo utilizado por un rol.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501076",
+      "messagebody": "No se puede enviar a autorizar. La aplicaciÃ³n debe tener por lo menos un servicio.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501077",
+      "messagebody": "No se puede enviar a autorizar. La aplicaciÃ³n debe tener por lo menos un atributo.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501078",
+      "messagebody": "No se puede enviar a autorizar. La aplicaciÃ³n debe tener por lo menos un rol.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501079",
+      "messagebody": "No se puede agregar el atributo INTERNO. La aplicaciÃ³n estÃ¡ siendo usada por empresas no internas.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501080",
+      "messagebody": "Debe seleccionar al menos una cuenta.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501081",
+      "messagebody": "Enviar a autorizar exitoso.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501082",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: Disponible.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501083",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: Creada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501084",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: En Proceso.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501085",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: Por Autorizar.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501086",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: Por Eliminar.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501087",
+      "messagebody": "ModificaciÃ³n exitosa, aplicacion en estado: Eliminada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501088",
+      "messagebody": "ModificaciÃ³n exitosa, aplicaciÃ³n Permanentemente Eliminada",
+      "severity": "info"
+    },
+    {
+      "messageid": "501089",
+      "messagebody": "No se puede enviar a autorizar la aplicaciÃ³n, pues el servicio no tiene subprocesos.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501090",
+      "messagebody": "Enviar a autorizar exitoso, la aplicaciÃ³n se encuentra en estado: En Proceso.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501091",
+      "messagebody": "Enviar a eliminar exitoso, la aplicaciÃ³n se encuentra en estado: Eliminada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501092",
+      "messagebody": "Rechazar eliminaciÃ³n exitosa, la aplicaciÃ³n se encuentra en estado: Rechazada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501093",
+      "messagebody": "Eliminar aplicaciÃ³n exitosa, la aplicaciÃ³n se encuentra Permanentemente Eliminada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501094",
+      "messagebody": "Rechazar aplicaciÃ³n exitosa, la aplicaciÃ³n se encuentra en estado: Rechazada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501095",
+      "messagebody": "Autorizar aplicaciÃ³n exitosa, la aplicaciÃ³n se encuentra en estado: Creada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501096",
+      "messagebody": "Empresa guardada existosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501097",
+      "messagebody": "ReactivaciÃ³n de empresa exitosa.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501098",
+      "messagebody": "EliminaciÃ³n de empresa exitosa.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501099",
+      "messagebody": "AutorizaciÃ³n de empresa exitosa.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501100",
+      "messagebody": "Rechazo de empresa exitoso.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501101",
+      "messagebody": "Atributo eliminado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501102",
+      "messagebody": "El atributo no puede ser borrado ya que esta siendo utilizado por una aplicaciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501103",
+      "messagebody": "Atributo creado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501104",
+      "messagebody": "No se puede agregar el atributo, porque ya existe uno con el mismo nombre.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501105",
+      "messagebody": "Atributo modificado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501106",
+      "messagebody": "Â¿Esta seguro que desea bloquear al usuario?",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501107",
+      "messagebody": "Empresa ya existe en la lista de empresas de este usuario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501108",
+      "messagebody": "Usuario creado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501109",
+      "messagebody": "Usuario modificado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501110",
+      "messagebody": "EliminaciÃ³n de usuario exitosa.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501111",
+      "messagebody": "Enviar a eliminar exitoso.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501112",
+      "messagebody": "ReactivaciÃ³n de usuario exitosa.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501113",
+      "messagebody": "Debe seleccionar por lo menos un rol.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501114",
+      "messagebody": "El nombre del servicio ya existe.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501115",
+      "messagebody": "El cÃ³digo de nivel ingresado ya existe en el servicio.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501116",
+      "messagebody": "Falta nombre de la empresa.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501117",
+      "messagebody": "Debe seleccionar por lo menos una aplicaciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501118",
+      "messagebody": "No se puede cambiar el tipo de servicio. El subproceso ya estÃ¡ siendo utilizado por otro proceso.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501119",
+      "messagebody": "El nombre del rol ya existe.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501120",
+      "messagebody": "No se puede crear el rol, debe tener por lo menos un servicio.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501121",
+      "messagebody": "No existe aplicaciÃ³n en el estado",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501122",
+      "messagebody": "No existe empresa en el estado",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501123",
+      "messagebody": "No puede crear la empresa pues ya existe una con ese rut. Puede editar la empresa existente haciendo clic en Editar empresa.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501124",
+      "messagebody": "No existe empresa enrolada con este rut.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501125",
+      "messagebody": "No existe usuario en el estado",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501126",
+      "messagebody": "No puede crear un nuevo usuario pues ya existe uno con ese rut. Puede editar el usuario existente haciendo clic en Editar usuario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501127",
+      "messagebody": "El rut ingresado no se encuentra en nuestros registros. Por favor revise si ingresÃ³ el rut correctamente",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501128",
+      "messagebody": "Falta agregar empresa al usuario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501129",
+      "messagebody": "Falta nombre del usuario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501130",
+      "messagebody": "Falta agregar aplicaciÃ³n al usuario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501131",
+      "messagebody": "Falta agregar roles.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501132",
+      "messagebody": "Empresa no encontrada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501133",
+      "messagebody": "Estimado Cliente, No podemos realizar el proceso, la informaciÃ³n no estÃ¡ disponible.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501134",
+      "messagebody": "Debe seleccionar al menos una lÃ­nea.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501135",
+      "messagebody": "Debe ingresar todas las coordenadas solicitadas de su Digicard.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501136",
+      "messagebody": "Debe ingresar todos los dÃ­gitos de su Digipass.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501137",
+      "messagebody": "Estimado Cliente, la operaciÃ³n fue completada con Ã©xito.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501138",
+      "messagebody": "Debe ingresar un telÃ©fono fijo.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501139",
+      "messagebody": "Debe ingresar regiÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501140",
+      "messagebody": "Debe ingresar ciudad.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501141",
+      "messagebody": "Debe ingresar comuna.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501142",
+      "messagebody": "Cuenta supera los 30 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501143",
+      "messagebody": "CÃ³digo IBAN no cumple el mÃ­nimo de 28 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501144",
+      "messagebody": "Estimado Cliente: SegÃºn nuestros registros su dispositivo se encuentra bloqueado. Para obtener mayor informaciÃ³n, comunÃ­quese con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501145",
+      "messagebody": "Ingrese solo letras y/o nÃºmeros sin espacios",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501146",
+      "messagebody": "Los datos ingresados son incorrectos, corrÃ­jalos e intente nuevamente",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501147",
+      "messagebody": "El monto no debe exceder los US$10.000",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501148",
+      "messagebody": "Estimado Cliente, recuerde revisar las cartas inscritas para evitar duplicidades",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501149",
+      "messagebody": "Debe ingresar Glosa",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501150",
+      "messagebody": "Glosa no puede superar los 1200 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501151",
+      "messagebody": "Debe ingresar direcciÃ³n de banco intermediario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501152",
+      "messagebody": "Cuenta cerrada, bloqueada o no corresponde al RUT",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501153",
+      "messagebody": "Debe ingresar direcciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501154",
+      "messagebody": "La informaciÃ³n ingresada contiene palabras inapropiadas. Modifique la informaciÃ³n para continuar.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501155",
+      "messagebody": "La fecha \"Desde\" no puede ser mayor a la fecha \"Hasta\".",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501156",
+      "messagebody": "El rango de consulta no puede ser superior a un aÃ±o.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501157",
+      "messagebody": "Según nuestros registros Ud. no dispone de un dispositivo de seguridad para realizar este proceso. Para obtener mayor información comuníquese con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501158",
+      "messagebody": "Su clave ha sido modificada exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501159",
+      "messagebody": "SegÃºn nuestros registros su dispositivo de seguridad se encuentra bloqueado. Para desbloquearlo comunÃ­quese con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501160",
+      "messagebody": "Su dispositivo ha sido activado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501161",
+      "messagebody": "Este servicio estÃ¡ temporalmente no disponible, por favor intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501162",
+      "messagebody": "Cada AplicaciÃ³n debe tener al menos una cuenta seleccionada",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501163",
+      "messagebody": "Â¿EstÃ¡ seguro que desea continuar? Si presiona \"Aceptar\", perderÃ¡ lo realizado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501164",
+      "messagebody": "Usuario ya tiene otra versiÃ³n en proceso, edite esta Ãºltima.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501165",
+      "messagebody": "Empresa ya tiene otra versiÃ³n en proceso, edite esta Ãºltima.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501166",
+      "messagebody": "No se puede completar el cambio de estado, la fecha de ejecuciÃ³n es mayor a la fecha actual",
+      "severity": "error"
+    },
+    {
+      "messageid": "501167",
+      "messagebody": "Campo no debe superar los 5 enteros y 4 decimales",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501168",
+      "messagebody": "Debe ingresar un comentario de ejecuciÃ³n parcial",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501169",
+      "messagebody": "Los comentarios han sido omitidos por contener palabras inapropiadas",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501170",
+      "messagebody": "Usted no tiene permisos para realizar esta consulta",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501171",
+      "messagebody": "Debe ingresar Paridad",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501172",
+      "messagebody": "Debe ingresar valor mayor que cero",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501173",
+      "messagebody": "No existe InformaciÃ³n para la consulta solicitada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501174",
+      "messagebody": "Debe seleccionar al menos {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501175",
+      "messagebody": "Monedas entre cuentas son distintas",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501176",
+      "messagebody": "Ha superado el limite permitido de {0} {1}. Debe desmarcar {2} {1} para poder continuar.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501177",
+      "messagebody": "El formato de archivo seleccionado no estÃ¡ permitido, seleccione un archivo en formato {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501178",
+      "messagebody": "El tamaÃ±o del archivo excede el mÃ¡ximo, seleccione un archivo hasta {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501179",
+      "messagebody": "La resoluciÃ³n del archivo es {0}, seleccione una imagen de {1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501180",
+      "messagebody": "En este momento no es posible eliminar su imagen de Perfil. Por favor intente mÃ¡s tarde",
+      "severity": "error"
+    },
+    {
+      "messageid": "501181",
+      "messagebody": "Debe ingresar antecedentes para la aclaraciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501182",
+      "messagebody": "En este momento no estÃ¡ disponible la informaciÃ³n de su Ejecutivo de Cuenta. Por favor intente mÃ¡s tarde.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501183",
+      "messagebody": "No existe InformaciÃ³n para la consulta solicitada.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501184",
+      "messagebody": "{0} no disponible.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501185",
+      "messagebody": "Encuesta realizada con Ã©xito. Muchas Gracias por su tiempo. La sesiÃ³n se cerrarÃ¡ en unos segundos mÃ¡s.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501186",
+      "messagebody": "Monto no debe superar 12 enteros y 2 decimales.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501187",
+      "messagebody": "Ud. estÃ¡ a punto de cambiar el estado de esta encuesta. Â¿EstÃ¡ seguro que desea realizar esta operaciÃ³n?",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501188",
+      "messagebody": "Largo mÃ¡ximo de 29 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501189",
+      "messagebody": "Debe ingresar un Destino de los Fondos",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501190",
+      "messagebody": "Esta operaciÃ³n requiere informaciÃ³n adicional, por favor contacte a su Ejecutivo.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501191",
+      "messagebody": "Debe ingresar un alias",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501192",
+      "messagebody": "El nombre de la plantilla favorita ya existe",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501193",
+      "messagebody": "Alias no puede superar los 30 caracteres",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501194",
+      "messagebody": "Monto excede Cupo Total",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501195",
+      "messagebody": "Debes ingresar Clave",
+      "severity": "error"
+    },
+    {
+      "messageid": "501196",
+      "messagebody": "Debes ingresar Rut",
+      "severity": "error"
+    },
+    {
+      "messageid": "501197",
+      "messagebody": "El Rut ingresado no es vÃ¡lido.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501198",
+      "messagebody": "Este servicio estÃ¡ temporalmente no disponible, por favor intenta mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501199",
+      "messagebody": "Estimado Cliente: SegÃºn nuestros registros, no dispones de un dispositivo de seguridad para realizar este proceso. Para obtener mÃ¡s informaciÃ³n comunÃ­cate con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501200",
+      "messagebody": "Tu clave ha sido {0} exitosamente. Para ingresar al portal presiona el botÃ³n \"Continuar\".",
+      "severity": "info"
+    },
+    {
+      "messageid": "501201",
+      "messagebody": "La clave no cumple las polÃ­ticas de seguridad.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501202",
+      "messagebody": "Las claves ingresadas no coinciden",
+      "severity": "error"
+    },
+    {
+      "messageid": "501203",
+      "messagebody": "Los datos ingresados no son correctos. Recuerda que al tercer intento fallido tu clave serÃ¡ bloqueada. Por favor intenta nuevamente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501204",
+      "messagebody": "Su clave ha sido modificada exitosamente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501205",
+      "messagebody": "Debes ingresar antecedentes para la aclaraciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501206",
+      "messagebody": "La Fecha \"Desde\" no puede ser mayor a la fecha \"Hasta\"",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501207",
+      "messagebody": "No existe informaciÃ³n para la consulta solicitada",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501208",
+      "messagebody": "Debes ingresar {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501209",
+      "messagebody": "El valor de la propiedad debe ser un monto dentro del rango indicado en el ejemplo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501210",
+      "messagebody": "El valor del pie no puede ser igual o mayor al valor de la propiedad",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501211",
+      "messagebody": "Formato {0} incorrecto.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501212",
+      "messagebody": "Debe ingresar {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501213",
+      "messagebody": "Estimado Cliente, no existen beneficiarios para los criterios seleccionados en la Agenda.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501214",
+      "messagebody": "No se pudo eliminar tu imagen de perfil, por favor intenta mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501215",
+      "messagebody": "Debes confirmar {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501216",
+      "messagebody": "No existen datos para los criterios de bÃºsqueda seleccionados.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501217",
+      "messagebody": "Debes seleccionar {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501218",
+      "messagebody": "Debe seleccionar {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501219",
+      "messagebody": "El monto ingresado no puede superar el disponible para transferir.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501220",
+      "messagebody": "Monto debe ser mayor que cero.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501221",
+      "messagebody": "El formato de archivo seleccionado no estÃ¡ permitido, seleccione un archivo en formato {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501222",
+      "messagebody": "El proceso no fue completado. Por favor, intenta mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501223",
+      "messagebody": "El tamaÃ±o del archivo es demasiado pequeÃ±o, selecciona una imagen de mÃ­nimo 250 pÃ­xeles de ancho.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501224",
+      "messagebody": "El tamaÃ±o del archivo excede el mÃ¡ximo, selecciona un archivo hasta {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501225",
+      "messagebody": "La Fecha \"Inicio\" no puede ser mayor o igual a la fecha \"Termino\"",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501226",
+      "messagebody": "Estimado Cliente, la operaciÃ³n no fue completada. Los siguientes campos no pudieron ser actualizados:",
+      "severity": "error"
+    },
+    {
+      "messageid": "501227",
+      "messagebody": "La operaciÃ³n no fue completada. Los siguientes campos no pudieron ser actualizados:",
+      "severity": "error"
+    },
+    {
+      "messageid": "501228",
+      "messagebody": "SegÃºn nuestros registros no dispones de un dispositivo de seguridad para realizar este proceso. Para mÃ¡s informaciÃ³n, comunÃ­cate con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501229",
+      "messagebody": "SegÃºn nuestros registros tu dispositivo de seguridad no se encuentra habilitado. Para mÃ¡s informaciÃ³n, comunÃ­cate con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501230",
+      "messagebody": "SegÃºn nuestros registros tu dispositivo se encuentra bloqueado. Para mÃ¡s informaciÃ³n, comunÃ­cate con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501231",
+      "messagebody": "Su dispositivo ha sido bloqueado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501232",
+      "messagebody": "Tu dispositivo ha sido bloqueado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501233",
+      "messagebody": "Actualmente no hay destinatarios en la agenda.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501234",
+      "messagebody": "No puede superar las 13 cifras.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501235",
+      "messagebody": "El bloqueo completo fue realizado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501236",
+      "messagebody": "El desbloqueo completo fue realizado exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501237",
+      "messagebody": "Se ha producido un error. Por favor, intente mÃ¡s tarde",
+      "severity": "error"
+    },
+    {
+      "messageid": "501238",
+      "messagebody": "Destinatario(s) no fueron agregado(s).",
+      "severity": "error"
+    },
+    {
+      "messageid": "501239",
+      "messagebody": "El formato del archivo no corresponde al definido.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501240",
+      "messagebody": "El tamaÃ±o del archivo es superior al definido.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501241",
+      "messagebody": "El bloqueo/desbloqueo parcial, fue realizado exitosamente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501242",
+      "messagebody": "Debe seleccionar un Rol Base",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501243",
+      "messagebody": "No tiene un contrato con Tipo de Cambio o Paridad disponible. Intente mÃ¡s tarde",
+      "severity": "error"
+    },
+    {
+      "messageid": "501244",
+      "messagebody": "Estimado Cliente, su operaciÃ³n ha sido enviada a ejecuciÃ³n. Las comisiones de esta transacciÃ³n serÃ¡n cargadas a la cuenta indicada\".",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501245",
+      "messagebody": "Monto de Pago no debe exceder tu Cupo Utilizado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501246",
+      "messagebody": "Monto de Pago no debe exceder el cupo disponible de la cuenta de cargo seleccionada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501247",
+      "messagebody": "Ingresa Monto a Abonar.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501248",
+      "messagebody": "El nÃºmero de cuenta no es vÃ¡lido.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501249",
+      "messagebody": "Monto para Avance debe ser minimo {1}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501250",
+      "messagebody": "Monto no debe exceder al Cupo Disponible para Avance.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501251",
+      "messagebody": "[0] no puede ser anterior a {1}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501252",
+      "messagebody": "Actualmente no existen transferencias en el periodo seleccionado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501253",
+      "messagebody": "Mail ya ingresado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501254",
+      "messagebody": "Monto fuera de rango permitido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501255",
+      "messagebody": "Tus accesos directos fueron actualizados exitosamente.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501256",
+      "messagebody": "Estimado Cliente, la tarjeta seleccionada no cuenta con Cupo Internacional",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501257",
+      "messagebody": "Algunos de tus datos no fueron registrados. Intenta nuevamente dentro del portal. Para ingresar al portal presiona el botÃ³n \"Continuar\".",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501258",
+      "messagebody": "Clave incorrecta, intenta nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501259",
+      "messagebody": "La tarjeta seleccionada no puede realizar esta configuraciÃ³n ya que se encuentra Bloqueada",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501260",
+      "messagebody": "Debe confirmar nueva PinPass.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501261",
+      "messagebody": "Estimado Cliente, SegÃºn nuestros registros su dispositivo de seguridad no se encuentra habilitado. Para obtener mayor informaciÃ³n, comunÃ­quese con nuestro Servicio a Clientes.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501262",
+      "messagebody": "La solicitud de creaciÃ³n y cambio de su PinPass ha sido procesada exitosamente. Desde este momento ya puede realizar compras Nacionales e Internacionales.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501263",
+      "messagebody": "El tamaÃ±o del archivo supera LÃ­mite",
+      "severity": "error"
+    },
+    {
+      "messageid": "501264",
+      "messagebody": "No existen Beneficiarios en la Agenda",
+      "severity": "error"
+    },
+    {
+      "messageid": "501265",
+      "messagebody": "No se ha podido subir el archivo correctamente, intÃ©ntelo nuevamente",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501266",
+      "messagebody": "Estimado Cliente, Usted no tiene los permisos para visualizar esta pÃ¡gina.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501267",
+      "messagebody": "Estimado Cliente, Usted no ha realizado ningÃºn cambio en la Transferencia.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501268",
+      "messagebody": "Importante: Renovamos el contenido de la consulta de DepÃ³sitos vigentes para hacerlo mÃ¡s claro y completo. Revisa aquÃ­ la descripciÃ³n de las principales columnas.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501269",
+      "messagebody": "Importante: Renovamos el contenido de tu Cartola HistÃ³rica para hacerlo mÃ¡s claro y completo. Revisa aquÃ­ la descripciÃ³n de las principales columnas.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501270",
+      "messagebody": "En este momento no podemos atender tu solicitud, por favor intenta nuevamente. Si el problema persiste llama a Fonobank.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501271",
+      "messagebody": "En este momento no podemos atender su solicitud, por favor intente nuevamente. Si el problema persiste llame a Servicio al Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501272",
+      "messagebody": "Declaro (declaramos) que ustedes quedan exentos de toda responsabilidad con motivo del no pago solicitado, haciÃ©ndome (haciÃ©ndonos) responsable (es) de todo gasto, daÃ±o o perjuicio que ello les pueda ocasionar y me (nos) obligo (obligamos) a reintegrar a Uds. el importe total de cualquier pago que tenga que efectuar y daÃ±os o perjuicios que sufran, haciÃ©ndome (haciÃ©ndonos) cargo de cualquier reclamaciÃ³n que contra el Banco se dirija, con motivo del (de los) mencionado (s) cheque (s).",
+      "severity": "info"
+    },
+    {
+      "messageid": "501273",
+      "messagebody": "Declaro (declaramos) conocer el art.22 de la Ley de Cuentas Corrientes Bancarias y Cheques, el cual dispone que el que gira sin tener fondos disponibles de antemano, sobre cuenta cerrada o inexistente, o revocare el cheque por causas distintas a las seÃ±aladas en el art.26 de la citada ley, y no consignare fondos suficientes en el plazo legal, serÃ¡ sancionado con pena de presidio.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501274",
+      "messagebody": "Cupo solicitado no debe exceder el cupo disponible de la tarjeta de crÃ©dito seleccionada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501275",
+      "messagebody": "Cupo solicitado no debe ser menor o igual a cero.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501276",
+      "messagebody": "No existe {0} para {1}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501277",
+      "messagebody": "Cupo solicitado supera el rango permitido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501278",
+      "messagebody": "No se encontraron beneficiarios para el criterio de bÃºsqueda.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501279",
+      "messagebody": "Monto mÃ¡ximo de transferencias $ 5.000.000. Si necesita realizar una Transferencia de Fondos por un monto superior, utilice la opciÃ³n Transferencia Altos Montos.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501280",
+      "messagebody": "Los datos del destinatario no se encuentran en la agenda",
+      "severity": "error"
+    },
+    {
+      "messageid": "501281",
+      "messagebody": "No se puede adjuntar este archivo, se ha superado el lÃ­mite de adjuntos.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501282",
+      "messagebody": "El usuario no posee cuentas asociadas a esta operaciÃ³n",
+      "severity": "error"
+    },
+    {
+      "messageid": "501283",
+      "messagebody": "No se encontraron transferencias para el criterio de bÃºsqueda",
+      "severity": "error"
+    },
+    {
+      "messageid": "501284",
+      "messagebody": "Estimado Cliente, Usted no tiene los permisos para ejecutar esta acciÃ³n.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501285",
+      "messagebody": "No existen movimientos histÃ³ricos para descargar en el perÃ­odo de consulta seleccionado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501286",
+      "messagebody": "Estimado Cliente, nombre de archivo supera el mÃ¡ximo.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501287",
+      "messagebody": "Monto de Pago no debe exceder al Cupo Utilizado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501288",
+      "messagebody": "Monto de Pago excede el cupo disponible de la cuenta de cargo seleccionada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501289",
+      "messagebody": "Ingrese Monto a Abonar",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501290",
+      "messagebody": "No existen mensajes asociados a esta transacciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501291",
+      "messagebody": "Debes responder la pregunta de seguridad.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501292",
+      "messagebody": "Cliente debe ser mayor de {0} aÃ±os para la Solicitud de Tarjeta.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501293",
+      "messagebody": "Renta LÃ­quida Mensual no debe ser menor o igual a cero.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501294",
+      "messagebody": "Monto no debe exceder Cupo Total {0} de la Tarjeta Titular",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501295",
+      "messagebody": "Tus datos han sido guardados exitosamente. Para ingresar al portal presiona el botÃ³n \"continuar\".",
+      "severity": "info"
+    },
+    {
+      "messageid": "501296",
+      "messagebody": "Tu dispositivo ha sido activado exitosamente. Para ingresar al portal presiona el botÃ³n \"continuar\".",
+      "severity": "error"
+    },
+    {
+      "messageid": "501297",
+      "messagebody": "La fecha de vencimiento debe ser mayor a {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501298",
+      "messagebody": "Monto comisiÃ³n debe ser mÃ¡ximo 12 enteros y 2 decimales.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501299",
+      "messagebody": "ObservaciÃ³n no puede superar los 140 caracteres.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501300",
+      "messagebody": "Tasa Anual no debe superar 2 enteros y 5 decimales.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501301",
+      "messagebody": "Tasa de interÃ©s no debe superar 2 enteros y 5 decimales.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501302",
+      "messagebody": "Tus datos han sido guardados y tu dispositivo activado exitosamente. Para ingresar al portal presiona el botÃ³n \"continuar\".",
+      "severity": "info"
+    },
+    {
+      "messageid": "501303",
+      "messagebody": "No se puede realizar esta solicitud ya que la Tarjeta seleccionada se encuentra Bloqueada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501304",
+      "messagebody": "Las siguientes facultades son invÃ¡lidas: {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501305",
+      "messagebody": "La secuencia de facultades {0} ya existe",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501306",
+      "messagebody": "Este servicio tiene asignado el mÃ¡ximo de secuencias de facultades configurables",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501307",
+      "messagebody": "Las siguientes facultades estÃ¡n duplicadas en el ingreso: {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501308",
+      "messagebody": "Estimado Cliente, el servicio no se encuentra disponible",
+      "severity": "error"
+    },
+    {
+      "messageid": "501309",
+      "messagebody": "El {0} ingresado es invÃ¡lido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501310",
+      "messagebody": "Estimado Cliente, la transacciÃ³n seleccionada no puede ser reparada",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501311",
+      "messagebody": "Estimado Cliente, algunas de las transacciones seleccionadas no pueden ser reparadas. Intente nuevamente realizando otra selecciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501312",
+      "messagebody": "Tipo de Cuenta no vÃ¡lido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501313",
+      "messagebody": "El identificador de cuenta no es vÃ¡lido. IngrÃ©salo nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501314",
+      "messagebody": "Debes asignarle un nombre a tu cuenta.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501315",
+      "messagebody": "Debes ingresar mÃºltiplos de $5.000",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501316",
+      "messagebody": "Saldo insuficiente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501317",
+      "messagebody": "La clave debe tener 5 dÃ­gitos.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501318",
+      "messagebody": "La Tarjeta de CrÃ©dito no tiene Deuda Vigente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501319",
+      "messagebody": "Monto debe ser mayor a {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501320",
+      "messagebody": "Cantidad de Cuotas fuera de rango {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501321",
+      "messagebody": "No tienes pagos registrados.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501322",
+      "messagebody": "No tienes cuentas inscritas.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501323",
+      "messagebody": "En estos momentos no podemos atender tu solicitud, por favor intenta mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501324",
+      "messagebody": "Este mes de No Pago aplicarÃ¡ desde el prÃ³ximo aÃ±o.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501325",
+      "messagebody": "Sin datos a la fecha",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501326",
+      "messagebody": "InformaciÃ³n no disponible",
+      "severity": "error"
+    },
+    {
+      "messageid": "501327",
+      "messagebody": "Actualmente no tienes saldos o productos de inversiÃ³n contratados. Si quieres comenzar a invertir ingresa a Gestiones Frecuentes o directamente al MenÃº Inversiones.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501328",
+      "messagebody": "Actualmente no tienes saldo en la cuenta de inversiÃ³n seleccionada. Para mÃ¡s informaciÃ³n llama al 800 20 28 20 o escribe a banlinea@banchile.cl",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501329",
+      "messagebody": "Filtro no disponible.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501330",
+      "messagebody": "Monto de la OperaciÃ³n excede el Saldo de la Cuenta. La diferencia por {0} se cargarÃ¡ a la LÃ­nea de CrÃ©dito.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501331",
+      "messagebody": "Monto de la OperaciÃ³n excede el total disponible en la cuenta seleccionada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501332",
+      "messagebody": "El Precio LÃ­mite debe ser mayor a Precio de Mercado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501333",
+      "messagebody": "Digite nuevamente el precio lÃ­mite. Difiere del precio de mercado en una cantidad mayor al 10%.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501334",
+      "messagebody": "Sin informaciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501335",
+      "messagebody": "NÃºmero mÃ¡ximo de acciones a vender {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501336",
+      "messagebody": "{0} invÃ¡lido",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501337",
+      "messagebody": "El Ingreso de {0} es obligatorio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501338",
+      "messagebody": "La edad de ingreso mÃ¡xima es de 79 aÃ±os",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501339",
+      "messagebody": "Debe Aceptar {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501340",
+      "messagebody": "Monto debe ser mayor a precio de la acciÃ³n.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501341",
+      "messagebody": "Debes leer y aceptar las condiciones",
+      "severity": "error"
+    },
+    {
+      "messageid": "501342",
+      "messagebody": "Debe leer y aceptar las condiciones",
+      "severity": "error"
+    },
+    {
+      "messageid": "501343",
+      "messagebody": "La fecha de inicio no puede ser menor a la de hoy",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501344",
+      "messagebody": "La fecha de inicio no puede ser superior a un aÃ±o",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501345",
+      "messagebody": "La fecha de tÃ©rmino no puede ser menor o igual a la fecha de inicio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501346",
+      "messagebody": "La fecha de tÃ©rmino no puede superar los {0} dÃ­as desde la fecha de inicio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501347",
+      "messagebody": "Ya tienes seleccionado un CÃ³nyugue o Pareja relacionado al Titular",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501348",
+      "messagebody": "Fecha de nacimiento de hijo supera la edad permitida de contrataciÃ³n. Debes contratar otro seguro incorporÃ¡ndolo como asegurado viajero titular",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501349",
+      "messagebody": "La edad de ingreso mÃ¡xima es de {0} aÃ±os.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501350",
+      "messagebody": "Te falta(n)",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501351",
+      "messagebody": "Viajero(s) por agregar",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501352",
+      "messagebody": "Monto actualizado en base al resultado de acciones calculadas",
+      "severity": "info"
+    },
+    {
+      "messageid": "501353",
+      "messagebody": "La edad mÃ¡xima de ingreso debe ser menor a {0} aÃ±os",
+      "severity": "error"
+    },
+    {
+      "messageid": "501354",
+      "messagebody": "La edad mÃ­nima de ingreso debe ser mayor o igual a {0} aÃ±os",
+      "severity": "error"
+    },
+    {
+      "messageid": "501355",
+      "messagebody": "OperaciÃ³n excede el monto mÃ¡ximo permitido",
+      "severity": "info"
+    },
+    {
+      "messageid": "501356",
+      "messagebody": "Estimado Cliente, Usted no ha realizado ningÃºn cambio en la {0}.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501357",
+      "messagebody": "Patente InvÃ¡lida",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501358",
+      "messagebody": "El tipo de vehiculo no puede ser asegurado",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501359",
+      "messagebody": "El monto {0} es UF {1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501360",
+      "messagebody": "Este Seguro no permite inmuebles con antigÃ¼edad mayor a {0} aÃ±os y de construcciÃ³n {1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501361",
+      "messagebody": "El {0} no puede ser mayor a {1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501362",
+      "messagebody": "Estas seguro de abandonar el proceso de Rescate del DepÃ³sito NÂ° {0}? Para continuar presiona Aceptar. Para cancelar y volver al formulario de Rescate presiona Cancelar.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501363",
+      "messagebody": "El rescate de tu {0} NÂ° {1} ha sido realizado con Ã©xito.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501364",
+      "messagebody": "No dispone de Tarjeta(s) de CrÃ©dito para bloquear",
+      "severity": "error"
+    },
+    {
+      "messageid": "501365",
+      "messagebody": "No dispone de Tarjeta(s) para consultar",
+      "severity": "error"
+    },
+    {
+      "messageid": "501366",
+      "messagebody": "Rut posee preexistencias incompatibles con el tipo de seguro que se quiere contratar",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501367",
+      "messagebody": "Rut ya posee seguro OncolÃ³gico.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501368",
+      "messagebody": "Rut ya posee esta cobertura.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501369",
+      "messagebody": "El Asegurado Titular no puede ser {0} a {1} aÃ±os",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501370",
+      "messagebody": "Rut ya fue ingresado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501371",
+      "messagebody": "El CÃ³nyuge/Pareja o Conviviente Civil no puede ser {0} a {1} aÃ±os",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501372",
+      "messagebody": "Se debe seleccionar a lo menos un asegurado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501373",
+      "messagebody": "Se debe seleccionar a lo menos una enfermedad.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501374",
+      "messagebody": "Se debe Seleccionar Monto de Renta",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501375",
+      "messagebody": "{0} no puede superar {1} dÃ­gitos enteros y {2} decimales.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501376",
+      "messagebody": "Monto no puede ser inferior al mÃ­nimo permitido.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501377",
+      "messagebody": "{0} fuera de rango permitido.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501378",
+      "messagebody": "Tu DirecciÃ³n{0} ha sido actualizada con Ã©xito.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501379",
+      "messagebody": "Tu inversiÃ³n ha sido contratada con Ã©xito.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501380",
+      "messagebody": "El plazo ingresado fue ajustado al primer dÃ­a hÃ¡bil siguiente a la fecha de vencimiento original. Para DepÃ³sitos a plazo fijo el vencimiento siempre debe corresponder a un dÃ­a hÃ¡bil bancario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501381",
+      "messagebody": "Para asegurar a tu hijo mayor de {0} aÃ±os, debes contratar otro seguro como titular.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501382",
+      "messagebody": "El Monto es Obligatorio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501383",
+      "messagebody": "El Twitter es Obligatorio",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501384",
+      "messagebody": "PodrÃ¡s {0} tu {1}, ingresando en menÃº Perfil y Configuraciones opciÃ³n Datos Personales",
+      "severity": "info"
+    },
+    {
+      "messageid": "501385",
+      "messagebody": "Para recibir notificaciones por este canal, debes estar registrado en la app Mi Banco y tener activadas las notificaciones. El Servicio quedara disponible en 24 horas.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501386",
+      "messagebody": "A partir de {0}, las notificaciones por este canal tendrÃ¡n un costo de $ {1} por cada mensaje recibido.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501387",
+      "messagebody": "Para recibir notificaciones por este canal, debes ingresar tu usuario y seguir la cuenta twitter del Banco {0}",
+      "severity": "info"
+    },
+    {
+      "messageid": "501388",
+      "messagebody": "No dispone de {0} para consultar",
+      "severity": "error"
+    },
+    {
+      "messageid": "501389",
+      "messagebody": "No registra Orden de No Pago",
+      "severity": "error"
+    },
+    {
+      "messageid": "501390",
+      "messagebody": "EstÃ¡s a un paso de tener la experiencia de invertir con nosotros en Banchile Inversiones",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501391",
+      "messagebody": "Usted estÃ¡ a un paso de tener la experiencia de invertir con nosotros en Banchile Inversiones",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501392",
+      "messagebody": "EstÃ¡s prÃ³ximo a operar con este producto. Para hacerlo sigue los siguientes pasos en Banchile Inversiones",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501393",
+      "messagebody": "Usted estÃ¡ prÃ³ximo a operar con este producto. Para hacerlo siga los siguientes pasos en Banchile Inversiones",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501394",
+      "messagebody": "SerÃ¡s redireccionado al sitio banchileinversiones.cl",
+      "severity": "info"
+    },
+    {
+      "messageid": "501395",
+      "messagebody": "SerÃ¡ redireccionado al sitio banchileinversiones.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501396",
+      "messagebody": "Firma electrÃ³nicamente los contratos y documentaciÃ³n.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501397",
+      "messagebody": "Firme electrÃ³nicamente los contratos y documentaciÃ³n.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501398",
+      "messagebody": "QuedarÃ¡s habilitado para operar y podrÃ¡s regresar al sitio sin necesidad de autenticarte.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501399",
+      "messagebody": "QuedarÃ¡ habilitado para operar y podrÃ¡ regresar al sitio sin necesidad de autenticarse.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501400",
+      "messagebody": "Actualmente no tienes una tarjeta adicional asociada a esta titular. SolicÃ­tala ahora y defÃ­nele un lÃ­mite de gasto mensual",
+      "severity": "error"
+    },
+    {
+      "messageid": "501401",
+      "messagebody": "El identificador de cuenta no es vÃ¡lido. IngrÃ©selo nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501402",
+      "messagebody": "Debe asignarle un nombre a su cuenta.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501625",
+      "messagebody": "Esta cuenta ya se encuentra agregada, verifique la informaciÃ³n e intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501403",
+      "messagebody": "Para {0} el nÃºmero de {1} celular de seguridad, solicitamos concurrir al mesÃ³n de atenciÃ³n a clientes de nuestra red de sucursales {3}.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501404",
+      "messagebody": "Elige el menÃº InformaciÃ³n Personal, completa los datos y firma los documentos.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501405",
+      "messagebody": "Elija el menÃº InformaciÃ³n Personal, complete los datos y firme los documentos.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501406",
+      "messagebody": "Para dar Orden de No Cargo debes tener al menos un pago anterior.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501407",
+      "messagebody": "La solicitud de {0} fue enviada exitosamente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501408",
+      "messagebody": "Ingrese {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501409",
+      "messagebody": "Formato monto es 13 enteros y 2 decimales",
+      "severity": "error"
+    },
+    {
+      "messageid": "501410",
+      "messagebody": "Identificador ya existe",
+      "severity": "error"
+    },
+    {
+      "messageid": "501411",
+      "messagebody": "Seleccione {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501412",
+      "messagebody": "No se encontraron {0} con los parÃ¡metros ingresados",
+      "severity": "error"
+    },
+    {
+      "messageid": "501413",
+      "messagebody": "Presione configurar {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501414",
+      "messagebody": "El usuario estÃ¡ siendo modificado actualmente, intente mÃ¡s tarde",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501415",
+      "messagebody": "No se puede realizar esta acciÃ³n en el usuario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501416",
+      "messagebody": "Por el momento no tiene habilitada esta opciÃ³n. Si necesita realizar alguna inversiÃ³n, le solicitamos acercarse a las oficinas de Banchile Inversiones ubicadas en nuestras sucursales de la red Banco de Chile.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501417",
+      "messagebody": "SÃ³lo depÃ³sitos en Pesos pueden ser renovados por este canal. Para renovar depÃ³sitos en otras monedas comunÃ­quese con su Ejecutivo de Cuenta.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501418",
+      "messagebody": "Este servicio ya registra una SuspensiÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501419",
+      "messagebody": "Este servicio ya registra una Orden de No Cargo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501420",
+      "messagebody": "Para dar SuspensiÃ³n al servicio debe registrar al menos un pago anterior",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501421",
+      "messagebody": "Ã‰sta operaciÃ³n no estÃ¡ acogida a Plan Familia por lo que podrÃ­a estar afecta a cobro de comisiÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501422",
+      "messagebody": "No es posible reinvertir en esta cuenta ya que mantiene beneficio tributario 57 bis. Te recordamos que conforme a la Ley 20.780, de 2014, sobre Reforma Tributaria, a contar del 1 de enero de 2017, se derogÃ³ el beneficio tributario establecido en el artÃ­culo 57 bis, por lo que no es posible efectuar nuevas inversiones acogidas a dicha norma. Por favor elige otra cuenta para realizar la reinversiÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501423",
+      "messagebody": "No puede asignar este tipo de aplicaciÃ³n al usuario",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501424",
+      "messagebody": "La selecciÃ³n realizada no es vÃ¡lida para este usuario, por favor verifique su solicitud",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501425",
+      "messagebody": "Una vez que el usuario sea desbloqueado, podrÃ¡ acceder a la plataforma nuevamente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501426",
+      "messagebody": "Una vez que el usuario es bloqueado, no podrÃ¡ acceder a la plataforma hasta que sea desbloqueado. Cualquier proceso realizado por este usuario antes del bloqueo, seguirÃ¡ su flujo correspondiente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501427",
+      "messagebody": "Existen usuarios que no pudieron ser {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501428",
+      "messagebody": "Se han {0} satisfactoriamente los usuarios seleccionados",
+      "severity": "info"
+    },
+    {
+      "messageid": "501429",
+      "messagebody": "Usuario ya estÃ¡ {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501430",
+      "messagebody": "Se ha producido un error en el proceso. Por favor intenta mÃ¡s tarde",
+      "severity": "error"
+    },
+    {
+      "messageid": "501431",
+      "messagebody": "Error en la descarga, favor intente mÃ¡s tarde o comunÃ­quese con Fonobank 600 637 3838.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501432",
+      "messagebody": "Navegador no compatible con la descarga. Intente con otro Navegador o comunÃ­quese con Fonobank 600 637 3838.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501433",
+      "messagebody": "Para realizar giros mayor a {0} UF, favor {1} a {2} ejecutivo o {3} a Fonobank (600) 637 373",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501434",
+      "messagebody": "Esta configuraciÃ³n se aplicarÃ¡ a todos los tipos de operaciÃ³n de esta aplicaciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501435",
+      "messagebody": "Esta aplicaciÃ³n no requiere configurar Productos",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501436",
+      "messagebody": "Falta asignar apoderado(s)",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501437",
+      "messagebody": "Esta versiÃ³n ha sido {0} satisfactoriamente",
+      "severity": "info"
+    },
+    {
+      "messageid": "501438",
+      "messagebody": "Las modificaciones realizadas han sido eliminadas, este usuario no aparecerÃ¡ en listado de usuarios",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501439",
+      "messagebody": "Las modificaciones realizadas han sido eliminadas",
+      "severity": "info"
+    },
+    {
+      "messageid": "501440",
+      "messagebody": "El usuario ya se encuentra creado. Por favor, revise si ingresÃ³ el rut correctamente o ingrese en Buscar para modificar este usuario",
+      "severity": "error"
+    },
+    {
+      "messageid": "501441",
+      "messagebody": "No es posible realizar la operaciÃ³n. Favor verificar el(los) nÃºmero(s) identificador(es) o que la(s) cuenta(s) no se encuentre(n) inscrita(s).",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501442",
+      "messagebody": "Esta Cuenta ya estÃ¡ en listado de Cuentas por inscribir",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501443",
+      "messagebody": "Campo {0} debe tener como mÃ¡ximo {1} caracteres",
+      "severity": "error"
+    },
+    {
+      "messageid": "501444",
+      "messagebody": "La fecha de Vencimiento debe ser menor o igual a la Fecha de Pago",
+      "severity": "error"
+    },
+    {
+      "messageid": "501445",
+      "messagebody": "Se ha producido un error {0}. Por favor intenta mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501446",
+      "messagebody": "Debe activar al menos {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501447",
+      "messagebody": "Informamos que este crÃ©dito ya se encuentra cancelado.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501449",
+      "messagebody": "Referencia ingresada ya existe, ingrese una nueva referencia.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501450",
+      "messagebody": "Glosa ingresada ya existe, ingrese una nueva glosa.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501451",
+      "messagebody": "Rut ya es adicional de la tarjeta titular seleccionada o se encuentra en proceso",
+      "severity": "error"
+    },
+    {
+      "messageid": "501452",
+      "messagebody": "La renovaciÃ³n de tu DepÃ³sito NÂ° {0} ha sido realizada con Ã©xito.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501453",
+      "messagebody": "El DepÃ³sito NÂ° {0} no puede ser renovado. Revisa las condiciones del depÃ³sito o llama a Fonobank.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501454",
+      "messagebody": "El nuevo monto a invertir es {0} al del depÃ³sito vencido. En el paso siguiente debes indicar una cuenta en la cual {1} la diferencia.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501455",
+      "messagebody": "Estimado Cliente, en este momento no podemos procesar su requerimiento, intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501456",
+      "messagebody": "Usuario no puede ser creado, se han asignado roles que requieren que el usuario sea apoderado de la empresa",
+      "severity": "error"
+    },
+    {
+      "messageid": "501457",
+      "messagebody": "La empresa del usuario fue modificada, intente mÃ¡s tarde",
+      "severity": "error"
+    },
+    {
+      "messageid": "501458",
+      "messagebody": "No es posible continuar con la operaciÃ³n. La fecha de pago de la nÃ³mina estÃ¡ fuera de plazo.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501459",
+      "messagebody": "{0} excedido el monto mÃ¡ximo de ${1} definido para transferencias.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501460",
+      "messagebody": "Fecha de Embarque debe ser menor o igual a la Fecha de Vencimiento",
+      "severity": "error"
+    },
+    {
+      "messageid": "501461",
+      "messagebody": "Ingrese comentario",
+      "severity": "error"
+    },
+    {
+      "messageid": "501462",
+      "messagebody": "Ingrese nÃºmero de dÃ­as",
+      "severity": "error"
+    },
+    {
+      "messageid": "501463",
+      "messagebody": "Porcentaje de pago debe ser 100%",
+      "severity": "error"
+    },
+    {
+      "messageid": "501464",
+      "messagebody": "La permanencia de las cuotas rige a contar de la fecha de curse del aporte.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501465",
+      "messagebody": "Debe ser autorizado por otro administrador",
+      "severity": "error"
+    },
+    {
+      "messageid": "501466",
+      "messagebody": "Usted no puede procesar este {0}, estÃ¡ siendo procesado por un administrador {1}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501467",
+      "messagebody": "Â¿Guardar los Cambios ?",
+      "severity": "error"
+    },
+    {
+      "messageid": "501468",
+      "messagebody": "Eliminar Formato Seleccionado",
+      "severity": "error"
+    },
+    {
+      "messageid": "501469",
+      "messagebody": "Debe crear el formato con otro nombre",
+      "severity": "error"
+    },
+    {
+      "messageid": "501470",
+      "messagebody": "Debe Ingresar un nombre de Formato",
+      "severity": "error"
+    },
+    {
+      "messageid": "501471",
+      "messagebody": "Al salir de esta pantalla, perderÃ¡ todas las modificaciones realizadas en el formato",
+      "severity": "error"
+    },
+    {
+      "messageid": "501472",
+      "messagebody": "Una vez eliminado el formato no podrÃ¡ ser recuperado",
+      "severity": "error"
+    },
+    {
+      "messageid": "501473",
+      "messagebody": "CreaciÃ³n de Formato Exitoso",
+      "severity": "error"
+    },
+    {
+      "messageid": "501474",
+      "messagebody": "El formato estÃ¡ listo para ser utilizado",
+      "severity": "error"
+    },
+    {
+      "messageid": "501475",
+      "messagebody": "Formato Eliminado con Ã‰xito",
+      "severity": "error"
+    },
+    {
+      "messageid": "501476",
+      "messagebody": "No se encontraron coincidencias con los filtros seleccionados.Por favor intente nuevamente",
+      "severity": "error"
+    },
+    {
+      "messageid": "501477",
+      "messagebody": "De acuerdo a los filtros seleccionados, no existen resultados de bÃºsqueda. Por favor intente nuevamente",
+      "severity": "error"
+    },
+    {
+      "messageid": "501478",
+      "messagebody": "ModificaciÃ³n de Formato Exitoso",
+      "severity": "error"
+    },
+    {
+      "messageid": "501479",
+      "messagebody": "Debe ingresar un monto mÃ¡ximo mayor a cero",
+      "severity": "error"
+    },
+    {
+      "messageid": "501480",
+      "messagebody": "Estimado cliente, no hay comercios activos para consultar",
+      "severity": "error"
+    },
+    {
+      "messageid": "501481",
+      "messagebody": "El archivo ha sido cargado exitosamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501482",
+      "messagebody": "La bÃºsqueda excede el numero de registros permitidos. Ingrese mas informaciÃ³n",
+      "severity": "error"
+    },
+    {
+      "messageid": "501483",
+      "messagebody": "La bÃºsqueda debe ser mÃ¡s especÃ­fica, por favor ingrese mÃ¡s informaciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501484",
+      "messagebody": "Ha ocurrido {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501485",
+      "messagebody": "Estamos trabajando para corregir {0}. Le recomendamos volver a cargar la pÃ¡gina o salir del flujo.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501486",
+      "messagebody": "Estimado Cliente: SegÃºn nuestros registros Ud. no dispone de un dispositivo de seguridad para realizar este proceso. Para obtener mayor informaciÃ³n, comunÃ­quese con nuestro Servicio a Clientes",
+      "severity": "info"
+    },
+    {
+      "messageid": "501487",
+      "messagebody": "Estimado Cliente, ingresar la clave de BanconexiÃ³n para continuar",
+      "severity": "info"
+    },
+    {
+      "messageid": "501488",
+      "messagebody": "Estimado Cliente, no existe informaciÃ³n para el periodo consultado",
+      "severity": "error"
+    },
+    {
+      "messageid": "501489",
+      "messagebody": "El Nombre de Formato ya existe",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501490",
+      "messagebody": "La solicitud tiene pago(s) efectuado(s), no es posible enviar a detener",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501491",
+      "messagebody": "Estimado Cliente, usted no se encuentra habilitado para operar con la cuenta seleccionada",
+      "severity": "info"
+    },
+    {
+      "messageid": "501492",
+      "messagebody": "Estimado Cliente, usted no se encuentra habilitado para operar con Tarjeta de CrÃ©dito",
+      "severity": "info"
+    },
+    {
+      "messageid": "501493",
+      "messagebody": "El archivo no ha sido cargado correctamente. Revise los errores que se detallan a continuaciÃ³n. Si el problema persiste, asegÃºrese de que el formato del archivo corresponda al tipo de operaciÃ³n seleccionado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501494",
+      "messagebody": "Sin mensaje",
+      "severity": "info"
+    },
+    {
+      "messageid": "501495",
+      "messagebody": "Actualmente su agenda contiene mÃ¡s de 500 beneficiarios. Para facilitar su administraciÃ³n, hemos incorporado nuevos filtros de bÃºsqueda.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501496",
+      "messagebody": "Estimado Cliente: No se encuentran coincidencias para la bÃºsqueda realizada. Por favor ingrese mÃ¡s informaciÃ³n.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501497",
+      "messagebody": "Estimado Cliente: Se estÃ¡n mostrando los primeros 20 beneficiarios sobre la bÃºsqueda realizada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501498",
+      "messagebody": "Esta vista filtra automÃ¡ticamente los contactos favoritos de su agenda. Si usted aun no incorpora beneficiarios favoritos, presione la (",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501499",
+      "messagebody": ") para seleccionarlos.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501500",
+      "messagebody": "Actualmente su agenda contiene una cantidad igual o menor a 500 beneficiarios. Para facilitar su administraciÃ³n, hemos incorporado nuevos filtros de bÃºsqueda.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501501",
+      "messagebody": "Se ha superado el lÃ­mite mÃ¡ximo de caracteres permitidos",
+      "severity": "error"
+    },
+    {
+      "messageid": "501502",
+      "messagebody": "El monto no puede exceder de $ {0}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501503",
+      "messagebody": "Estimado Cliente, usted no dispone de una cuenta habilitada para efectuar esta transacciÃ³n",
+      "severity": "error"
+    },
+    {
+      "messageid": "501504",
+      "messagebody": "Error en el archivo de cargos",
+      "severity": "error"
+    },
+    {
+      "messageid": "501505",
+      "messagebody": "El proceso de validaciÃ³n encontrÃ³ errores en el archivo. Por favor, corrija el archivo e intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501506",
+      "messagebody": "Estimado Cliente, no ha sido posible procesar el archivo. Por favor, intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501507",
+      "messagebody": "No es posible ingresar caracteres especiales",
+      "severity": "error"
+    },
+    {
+      "messageid": "501508",
+      "messagebody": "No es posible realizar la transacciÃ³n, ya que no posee facultades para operar con la cuenta seleccionada",
+      "severity": "error"
+    },
+    {
+      "messageid": "501509",
+      "messagebody": "Nombre formato ya existe",
+      "severity": "error"
+    },
+    {
+      "messageid": "501510",
+      "messagebody": "Estimado Cliente, no ha sido posible descargar el archivo. Por favor intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501511",
+      "messagebody": "De acuerdo a nuestros registros, no puede crear usuarios ya que la empresa seleccionada no posee aplicaciones contratadas.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501512",
+      "messagebody": "Cifra no puede superar 13 dÃ­gitos enteros y 2 decimales.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501513",
+      "messagebody": "Monto de inversiÃ³n debe ser igual o superior al mÃ­nimo permitidoMonto de inversiÃ³n debe ser igual o superior al mÃ­nimo permitido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501514",
+      "messagebody": "Plazo fuera de rango permitido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501515",
+      "messagebody": "En este momento el valor de la UF no se encuentra disponible",
+      "severity": "error"
+    },
+    {
+      "messageid": "501516",
+      "messagebody": "En este momento el valor del dÃ³lar observado no se encuentra disponible",
+      "severity": "error"
+    },
+    {
+      "messageid": "501517",
+      "messagebody": "Para realizar depositos en USD debe tener una cuenta en esa moneda.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501518",
+      "messagebody": "Estimado Cliente: Lamentablemente no fue posible generar su clave. Por favor comunÃ­quese con nuestro Servicio al Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501519",
+      "messagebody": "Para transferir entre sus cuentas del Banco {0}, {1} utilizar la opciÃ³n Transferir entre Mis Cuentas",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501520",
+      "messagebody": "No existe medio de pago para continuar con la venta de {1} seguro.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501521",
+      "messagebody": "No fue posible crear el usuario.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501522",
+      "messagebody": "No fue posible realizar el cambio de clave.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501523",
+      "messagebody": "El NÂ° de TelÃ©fono debe tener 9 dÃ­gitos.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501524",
+      "messagebody": "No es posible agregar la empresa. Verifique los datos y vuelva a intentarlo.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501525",
+      "messagebody": "Su clave actual no es vÃ¡lida.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501526",
+      "messagebody": "El monto total de los documentos debe coincidir con el monto del pago.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501527",
+      "messagebody": "CÃ³digo DCV Comprador invÃ¡lido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501528",
+      "messagebody": "CÃ³digo DCV Vendedor invÃ¡lido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501529",
+      "messagebody": "Los cÃ³digos DCV deben ser distintos",
+      "severity": "error"
+    },
+    {
+      "messageid": "501530",
+      "messagebody": "Para que se efectÃºe la revocaciÃ³n de los apoderados seleccionados, debe realizar el envÃ­o de la solicitud generada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501531",
+      "messagebody": "No se encontraron apoderados para administrar.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501532",
+      "messagebody": "Los montos de las transacciones que estÃ¡n expresados en DÃ³lares se aproximan a 2 decimales, por lo que podrÃ­an presentar pequeÃ±as variaciones con el valor real.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501533",
+      "messagebody": "CÃ³digo DCV invÃ¡lido",
+      "severity": "error"
+    },
+    {
+      "messageid": "501534",
+      "messagebody": "Estimado Cliente, usted no dispone de una tarjeta de dÃ©bito habilitada para efectuar esta transacciÃ³n",
+      "severity": "error"
+    },
+    {
+      "messageid": "501535",
+      "messagebody": "Estimado Cliente, usted no se encuentra habilitado para operar con la cuenta seleccionada",
+      "severity": "error"
+    },
+    {
+      "messageid": "501536",
+      "messagebody": "Estimado Cliente actualmente usted no tiene depÃ³sitos vigentes para visualizar",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501537",
+      "messagebody": "Estimado Cliente, Usted no dispone de una cuenta habilitada para efectuar esta transacciÃ³n",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501538",
+      "messagebody": "La empresa no tiene informaciÃ³n para el perÃ­odo de consulta seleccionado. Por favor realice otra consulta.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501539",
+      "messagebody": "Utilice comas para montos con decimales.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501540",
+      "messagebody": "Formato BanconexiÃ³n 2.0 no puede ser eliminado",
+      "severity": "error"
+    },
+    {
+      "messageid": "501541",
+      "messagebody": "Rut Empresas deben acceder por Banconexion 2.0",
+      "severity": "error"
+    },
+    {
+      "messageid": "501549",
+      "messagebody": "Estimado Cliente, le recordamos que el telÃ©fono celular que ha modificado corresponde a un nÃºmero exclusivamente de contacto. Si usted desea cambiar su telÃ©fono de seguridad (registrado para recibir su clave dinÃ¡mica o enrolar sus apps) debe acercarse a alguna de nuestras sucursales.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501551",
+      "messagebody": "{0} fecha del primer pago entre los dÃ­as 01 al 26 del mes, para acceder a meses de no pago",
+      "severity": "error"
+    },
+    {
+      "messageid": "501566",
+      "messagebody": "Revise los datos ingresados o intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501542",
+      "messagebody": "Cierre esta ventana y vuelva a intentar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501543",
+      "messagebody": "Se ha presentado un error en la {0} del grupo. Por favor intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501544",
+      "messagebody": "Para crear un grupo, ingrese al link \"Crear Grupo\"",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501545",
+      "messagebody": "SÃ³lo puede modificar los grupos creados",
+      "severity": "error"
+    },
+    {
+      "messageid": "501546",
+      "messagebody": "Los elementos seleccionados han sido eliminados del listado",
+      "severity": "info"
+    },
+    {
+      "messageid": "501567",
+      "messagebody": "Las reglas indicadas a continuaciÃ³n serÃ¡n eliminadas, revisar y confirmar la acciÃ³n.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501568",
+      "messagebody": "Se ha presentado un error en la {0} de la regla. Por favor intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501552",
+      "messagebody": "Su Certificado Digital ha sido {0}.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501553",
+      "messagebody": "No fue posible {0} su Certificado Digital.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501554",
+      "messagebody": "La habilitaciÃ³n de Certificado Digital, requiere autorizaciÃ³n del mismo Certificado Digital.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501555",
+      "messagebody": "La deshabilitaciÃ³n de Certificado Digital, requiere autorizaciÃ³n del mismo Certificado Digital.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501556",
+      "messagebody": "Si no tiene su Certificado, debe operar llamando a Fonobank, al 600 6373838",
+      "severity": "error"
+    },
+    {
+      "messageid": "501557",
+      "messagebody": "Solicitar la {0} del Certificado generarÃ¡ una orden de trabajo y serÃ¡ contactado.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501558",
+      "messagebody": "Solicitar Certificado Digital generarÃ¡ una orden de trabajo y serÃ¡ contactado.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501559",
+      "messagebody": "Tenga presente antes de Revocar, que para deshabilitar el uso de Certificado Digital en la pÃ¡gina, es necesario realizar la operaciÃ³n con el mismo Certificado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501560",
+      "messagebody": "Datos incompletos",
+      "severity": "error"
+    },
+    {
+      "messageid": "501561",
+      "messagebody": "Tenga presente antes de Revocar, que para deshabilitar el uso de Certificado Digital en la pÃ¡gina, es necesario realizar la operaciÃ³n con el mismo Certificado.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501562",
+      "messagebody": "Por motivos de seguridad sus datos son extraidos desde â€œMi Perfilâ€. Para poder continuar con el proceso, deberÃ¡ completar su informaciÃ³n de contacto.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501563",
+      "messagebody": "Su solicitud de {0} Certificado Digital ha sido ingresada con Ã©xito.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501564",
+      "messagebody": "Su solicitud de {0} de Certificado Digital no se pudo realizar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501565",
+      "messagebody": "Se ha producido un error al realizar la solicitud de {0} del certificado. Por favor intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501570",
+      "messagebody": "Su solicitud de Certificado Digital no se pudo realizar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501571",
+      "messagebody": "Se ha producido un error al realizar la solicitud del certificado. Por favor intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501575",
+      "messagebody": "Estimado Cliente en estos momentos no es posible procesar tu solicitud de inversiÃ³n en Banco de Chile. Si necesitas mÃ¡s informaciÃ³n favor comunÃ­cate con tu ejecutivo de cuentas.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501577",
+      "messagebody": "No se ha detectado el token de Certificado Digital. Por favor inserte su Dispositivo de firma Digital.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501578",
+      "messagebody": "No se ha detectado el token de Certificado Digital. Por favor revise que la aplicaciÃ³n de Certificado Digital se encuentre instalada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501579",
+      "messagebody": "La clave debe tener mÃ­nimo 7 dÃ­gitos.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501580",
+      "messagebody": "Estimado cliente, segÃºn nuestros registros no dispones de un dispositivo de seguridad habilitado para realizar este proceso. Para mÃ¡s informaciÃ³n, comunÃ­cate con nuestro Servicio a Cliente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501581",
+      "messagebody": "No hay valor disponible para este segmento, monto, moneda, por favor comunÃ­quese con su contraparte comercial.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501583",
+      "messagebody": "El rut del autorizador no corresponde al Certificado Digital que intenta utilizar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501584",
+      "messagebody": "Estimado cliente, segÃºn nuestros registros su certificado digital se encuentra expirado.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501576",
+      "messagebody": "Estimado cliente, este servicio no estÃ¡ habilitado por el momento, favor dirÃ­gete a cualquiera de nuestras sucursales para obtener tu clave de internet.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501582",
+      "messagebody": "Estimado Cliente, en estos momentos esta pÃ¡gina no se encuentra disponible. Por favor, intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501574",
+      "messagebody": "Sin Solicitudes de CrÃ©dito Hipotecario SegÃºn nuestros registros no dispone de solicitudes de crÃ©dito en proceso de curse. Por favor intente mÃ¡s tarde o comunÃ­quese con su ejecutivo",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501593",
+      "messagebody": "{0} el Servicio por el cual {1} ser notificado.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501594",
+      "messagebody": "Lo invitamos a contestar una breve encuesta de la aplicaciÃ³n MI PASS que nos ayudarÃ¡ a mejorar su experiencia de servicio.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501604",
+      "messagebody": "Actualmente no tienes seguros contratados o pendientes de autorizaciÃ³n. Contamos con una amplia gama para tus distintas necesidades.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501605",
+      "messagebody": "Actualmente no tienes crÃ©ditos pendientes de aprobaciÃ³n. Simula y solicÃ­talo en pocos clics.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501595",
+      "messagebody": "Gracias por su tiempo. Descargue Mi Pass y autorice transacciones de una forma fÃ¡cil y segura.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501596",
+      "messagebody": "Encuesta realizada con Ã©xito. Muchas gracias por su tiempo. La sesiÃ³n se cerrarÃ¡ en unos segundos mÃ¡s.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501597",
+      "messagebody": "Â¿EstÃ¡ seguro de eliminar la notificaciÃ³n?",
+      "severity": "error"
+    },
+    {
+      "messageid": "501598",
+      "messagebody": "NotificaciÃ³n eliminada exitosamente",
+      "severity": "error"
+    },
+    {
+      "messageid": "501599",
+      "messagebody": "No fue posible eliminar la notificaciÃ³n, por favor intente nuevamente",
+      "severity": "error"
+    },
+    {
+      "messageid": "501600",
+      "messagebody": "No fue posible procesar lo solicitado, por favor intente nuevamente",
+      "severity": "error"
+    },
+    {
+      "messageid": "501601",
+      "messagebody": "Por el canal que {0} {1}.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501602",
+      "messagebody": "Este usuario y correo ya fueron ingresados",
+      "severity": "error"
+    },
+    {
+      "messageid": "501603",
+      "messagebody": "El servicio no tiene notificaciones creadas. Puede crear una notificaciÃ³n haciendo clic aquÃ­ o en â€œCrear nueva notificaciÃ³nâ€.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501607",
+      "messagebody": "La imagen del mandato no se encuentra disponible.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501608",
+      "messagebody": "Por favor intente mÃ¡s tarde.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501610",
+      "messagebody": "La nueva clave debe ser distinta a las Ãºltimas 4 ya registradas.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501611",
+      "messagebody": "Estimado cliente, para contratar depÃ³sitos a plazo debes tener registrada una ficha de inversiÃ³n, por lo cual dirÃ­gete a cualquiera de nuestras sucursales, o comunÃ­cate con nuestro Centro de Ayuda.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501612",
+      "messagebody": "El monto mÃ¡ximo por transferencia para {0} es de ${1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501613",
+      "messagebody": "Recuerde que el monto diario en transferencias para {0} no puede superar los ${1}, si esto sucede no se ejecutarÃ¡ la transferencia programada.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501614",
+      "messagebody": "No existe informaciÃ³n histÃ³rica para el perÃ­odo entre el {0} y {1}.Por favor realice una nueva consulta con otro perÃ­odo.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501585",
+      "messagebody": "La visualizaciÃ³n y descarga de facturas solo estÃ¡ disponible para operaciones electrÃ³nicas.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501586",
+      "messagebody": "La imagen de la factura no se encuentra disponible.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501587",
+      "messagebody": "Error al {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501588",
+      "messagebody": "La fecha de vencimiento serÃ¡ ajustada al primer dÃ­a hÃ¡bil siguiente a la fecha de vencimiento solicitada. Para Factoring el vencimiento siempre debe corresponder a un dÃ­a hÃ¡bil bancario.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501589",
+      "messagebody": "Se ha asignado como fecha de vencimiento 30 dÃ­as desde la carga a todas las facturas sin fecha de vencimiento. Para modificarla ingrese a AdministraciÃ³n de Facturas.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501590",
+      "messagebody": "El plazo entre la fecha de emisiÃ³n y vencimiento debe ser mayor o igual a {0} dÃ­as",
+      "severity": "error"
+    },
+    {
+      "messageid": "501591",
+      "messagebody": "La diferencia entre la fecha de vencimiento y emisiÃ³n puede ser mÃ¡ximo {0} dÃ­as",
+      "severity": "error"
+    },
+    {
+      "messageid": "501617",
+      "messagebody": "Los depositos a plazo contratados despues de las 14 horas apareceran en la Cartola Vigente el dia habil siguiente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501618",
+      "messagebody": "Los depositos a plazo abonados en su cuenta corriente despues de las 14 horas apareceran en la Cartola Vigente al dia habil siguiente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501621",
+      "messagebody": "La renovaciÃ³n del perÃ­odo para Solicitar Clave de {0} usuarios, se ha completado exitosamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501622",
+      "messagebody": "La renovaciÃ³n del perÃ­odo para Solicitar Clave de {0} usuarios, no ha sido realizada exitosamente. Por favor intÃ©ntelo nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501623",
+      "messagebody": "Se ha producido un error en el envÃ­o de correo al Usuario y Administrador(es). Por favor presione el botÃ³n Refresh para enviarlo nuevamente y finalizar la creaciÃ³n del Usuario.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501628",
+      "messagebody": "Verifique la extensiÃ³n del archivo e intente nuevamente.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501629",
+      "messagebody": "El aporte supera el monto mÃ¡ximo diario",
+      "severity": "error"
+    },
+    {
+      "messageid": "501630",
+      "messagebody": "No ha sido posible {0}, por favor intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501631",
+      "messagebody": "La tarjeta seleccionada no posee movimientos.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501632",
+      "messagebody": "No es posible asignar este tipo de cuentas para esta operaciÃ³n.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501633",
+      "messagebody": "El RUT del beneficiario es invÃ¡lido para cuenta cero.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501634",
+      "messagebody": "Esta cuenta ya fue ingresada anteriormente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501639",
+      "messagebody": "Para poder cursar este crÃ©dito, debe acercarse a cualquiera de las oficinas de nuestra red se sucursales para registrar su nÃºmero de celular de seguridad",
+      "severity": "info"
+    },
+    {
+      "messageid": "501640",
+      "messagebody": "No es posible realizar la simulaciÃ³n. Simule con un monto mÃ¡s bajo.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501641",
+      "messagebody": "No es posible realizar la operaciÃ³n. No registra chequeras activas",
+      "severity": "error"
+    },
+    {
+      "messageid": "501642",
+      "messagebody": "Monto para avance, debe ser mÃ­nimo $ {0}",
+      "severity": "error"
+    },
+    {
+      "messageid": "501644",
+      "messagebody": "Revise el estado de su {1} en el menÃº de ConfiguraciÃ³n de Notificaciones.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501645",
+      "messagebody": "No registra tarjetas activas para este servicio.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501646",
+      "messagebody": "Estimado Cliente, en este horario no es posible comprar o vender divisas.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501647",
+      "messagebody": "Estimado Cliente, momentÃ¡neamente no es posible comprar o vender divisas.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501648",
+      "messagebody": "Estimado Cliente, OperaciÃ³n excede el monto mÃ¡ximo permitido.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501650",
+      "messagebody": "Para vender DÃ³lares o Euros, es necesario tener una cuenta corriente de la misma moneda.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501651",
+      "messagebody": "A travÃ©s de esta opciÃ³n es posible configurar cÃ³mo se realizarÃ¡ el pago de la LÃ­nea de CrÃ©dito seleccionada.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501652",
+      "messagebody": "No se efectuarÃ¡n pagos automÃ¡ticos. Para pagar la lÃ­nea de crÃ©dito se debe realizar el pago o abono de la deuda en el MenÃº Pago LÃ­nea de CrÃ©dito, por caja en sucursales o a travÃ©s de Fonobank",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501653",
+      "messagebody": "Es posible configurar que los pagos a la deuda existente en la LÃ­nea de CrÃ©dito, se realicen con una frecuencia diaria o mensual. Sin perjuicio de lo anterior, igualmente es posible pagar o abonar a la deuda de la LÃ­nea de CrÃ©dito manualmente a travÃ©s de MenÃº Pago LÃ­nea de CrÃ©dito, por caja en sucursales o a travÃ©s de Fonobank.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501654",
+      "messagebody": "En caso que el cliente hubiere optado con anterioridad por alguna de las modalidades indicadas, dicha instrucciÃ³n, en esta oportunidad es modificada al seleccionar una modalidad de pago distinta. En el evento de no haber optado por ninguna de las modalidades de pago antes seÃ±aladas, el pago de la lÃ­nea de crÃ©dito serÃ¡ automÃ¡tico con los abonos que se hagan a la cuenta corriente respectiva, siempre y cuando no exista deuda vigente por crÃ©ditos no estipulados, de conformidad a la Ley sobre Cuentas Corrientes Bancarias y Cheques.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501655",
+      "messagebody": "Debido al horario en que se ingresÃ³ la solicitud de modificaciÃ³n de la modalidad de pago, esta comenzarÃ¡ a regir desde el dÃ­a hÃ¡bil siguiente, considerando la frecuencia de pago escogida.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501656",
+      "messagebody": "Avances son transacciones de cargo inmediato, devengan interÃ©s informado en esta transacciÃ³n desde que se efectÃºan, sea normal o en cuotas, con o sin periodo de gracia, estÃ¡ sujeto a comisiÃ³n y afecto a impuesto al crÃ©dito. En el caso de avance en cuotas el monto de los intereses del periodo que no alcancen a ser pagados con el monto de las cuotas correspondientes, se capitalizaran en la respectiva fecha de vencimiento, lo que declara conocer y aceptar.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501657",
+      "messagebody": "Estimado Cliente, no ha sido posible {0} la operaciÃ³n, intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501658",
+      "messagebody": "Estimado Cliente, no ha sido posible procesar el {0}, intente nuevamente.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501659",
+      "messagebody": "Para verificar que la operaciÃ³n ha sido efectuada, recuerde revisar en Consulta el estado de su {0}.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501660",
+      "messagebody": "El horario para realizar la operaciÃ³n es de {0} a {1} hrs",
+      "severity": "error"
+    },
+    {
+      "messageid": "501661",
+      "messagebody": "El monto de la operaciÃ³n supera el saldo disponible de la cuenta.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501662",
+      "messagebody": "En estos momentos usted no tiene instrucciones por autorizar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501663",
+      "messagebody": "En estos momentos usted no tiene instrucciones por reparar.",
+      "severity": "error"
+    },
+    {
+      "messageid": "501664",
+      "messagebody": "La instrucciÃ³n de {0} ha sido inscrita de forma exitosa.",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501831",
+      "messagebody": "&lt;h3 style='color:#1e851e;'&gt;Tarjeta bloqueada permanentemente, se generará una nueva tarjeta&lt;/h3&gt; &lt;strong&gt;IMPORTANTE: si tu tarjeta es adicional recuerda que el retiro de la nueva tarjeta lo debe hacer el titular de la tarjeta en la sucursal {0}. &lt;/strong&gt; &lt;br/&gt;Ten presente que el plazo de entrega es de 48 horas hábiles (RM) y 72 horas hábiles (Regiones).&lt;br/&gt;En caso de robo,debes dejar una denuncia en Carabineros y en caso de extravío una constancia. Ambas dentro de un plazo de 5 días. Se ha enviado un comprobante al correo &lt;strong&gt;{1}.&lt;/strong&gt;",
+      "severity": "info"
+    },
+    {
+      "messageid": "501832",
+      "messagebody": "&lt;h2 style='color:#0b78d0;'&gt;Tarjeta bloqueada permanentemente&lt;/h2&gt; Tarjeta bloqueada el día &lt;strong&gt;{0}&lt;/strong&gt;",
+      "severity": "info"
+    },
+    {
+      "messageid": "501833",
+      "messagebody": "La tarjeta de {0} ****{1} se ha &lt;strong&gt;bloqueado&lt;/br&gt;temporalmente&lt;/strong&gt;. Se ha enviado un comprobante al&lt;/br&gt; correo {2}",
+      "severity": "info"
+    },
+    {
+      "messageid": "501834",
+      "messagebody": "La tarjeta de {0} ****{1} se ha &lt;strong&gt;desbloqueado con &lt;/br&gt;éxito&lt;/strong&gt;. Se ha enviado un comprobante al correo &lt;/br&gt;&lt;strong&gt;{2}&lt;/strong&gt;",
+      "severity": "info"
+    },
+    {
+      "messageid": "501815",
+      "messagebody": "Acá podrás &lt;strong&gt;bloquear o desbloquear temporalmente tu tarjeta.&lt;/strong&gt; Esto afectará su uso de forma presencial, no presencial y en las billeteras digitales donde estén inscritas, incluyendo los servicios de compras por internet, {0} en cajeros automáticos y compras en comercios.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501816",
+      "messagebody": "Acá podrás &lt;strong&gt;bloquear o desbloquear temporalmente tu tarjeta.&lt;/strong&gt; Esta acción afectará los {0} en cajeros automáticos.",
+      "severity": "info"
+    },
+    {
+      "messageid": "501817",
+      "messagebody": "Al confirmar un &lt;strong&gt;bloqueo permanente&lt;/strong&gt;, se&lt;/br&gt; generará una nueva tarjeta.&lt;/br&gt; &lt;/br&gt;  Selecciona una sucursal para retirar tu nueva&lt;/br&gt; tarjeta, dentro de 48 hrs. hábiles en RM y 72&lt;/br&gt; horas hábiles en Regiones. &lt;strong&gt;IMPORTANTE: si tu tarjeta es adicional recuerda que el retiro lo debe hacer el titular de la tarjeta.&lt;/strong&gt;",
+      "severity": "info"
+    },
+    {
+      "messageid": "501846",
+      "messagebody": "Una vez desbloqueada(s) tu(s) transferencia(s), no olvides realizar al menos una transferencia a terceros, para evitar un nuevo bloqueo",
+      "severity": "info"
+    },
+    {
+      "messageid": "501847",
+      "messagebody": "Desde aquí puedes desbloquear tu(s) cuenta(s) inactiva(s) para realizar transferencias a terceros por cualquiera de nuestros canales digitales. Para mayor información comunícate al {0}",
+      "severity": "info"
+    },
+    {
+      "messageid": "501848",
+      "messagebody": "Se ha desbloqueado con éxito la funcionalidad de transferencias a terceros asociados a la cuenta {0}, N.º {1}. Se ha enviado un comprobante al correo {2}",
+      "severity": "info"
+    },
+    {
+      "messageid": "501849",
+      "messagebody": "Estimado Cliente Actualmente no tienes bloqueos vigentes para transferencias a terceros asociados a tu(s) cuenta(s)",
+      "severity": "info"
+    },
+    {
+      "messageid": "501859",
+      "messagebody": "&lt;h3 class='c-warning'&gt;Tarjeta bloqueada permanentemente, pero reemisión no disponible&lt;/h3&gt; &lt;strong&gt;IMPORTANTE: Para reemitir tu nueva tarjeta debes contactarte con nuestra Banca Telefónica al {0} &lt;/strong&gt; &lt;/br&gt; En caso de robo, debes dejar una denuncia en Carabineros y en caso de extravío una constancia. Ambas dentro de un plazo de 5 días. Se ha enviado un comprobante al correo {1}",
+      "severity": "warning"
+    },
+    {
+      "messageid": "501888",
+      "messagebody": "&lt;h3 style='color:#1e851e;'&gt;Tarjeta bloqueada permanentemente &lt;/h3&gt;&lt;strong&gt;IMPORTANTE: si tu tarjeta es adicional recuerda que el retiro lo debe hacer el titular de la tarjeta.&lt;/strong&gt; &lt;br/&gt;&lt;br/&gt;Para obtener tu nueva tarjeta, &lt;strong&gt;dirígete a cualquiera de las sucursales que enviamos a tu correo.&lt;/strong&gt;&lt;br/&gt;En caso de robo, debes dejar una denuncia en Carabineros y en caso de extravío una constancia. Ambas dentro de un plazo de 5 días. Se ha enviado un comprobante al correo &lt;strong&gt;{0}&lt;/strong&gt;",
+      "severity": "success"
+    },
+    {
+      "messageid": "501886",
+      "messagebody": "&lt;h2 class='c-warning'&gt;No encontramos sucursales con entrega inmediata &lt;/h2&gt; En este momento no hay sucursales disponibles para entrega inmediata en la comuna seleccionada. Puedes seleccionar una comuna diferente o revisar sucursales disponibles para entrega en 72 horas hábiles",
+      "severity": "success"
+    },
+    {
+      "messageid": "501889",
+      "messagebody": "&lt;h2 class='c-warning'&gt;No encontramos sucursales con entrega en 72 horas &lt;/h2&gt; En este momento no hay sucursales disponibles para entrega en 72 horas hábiles en la comuna seleccionada. Puedes seleccionar una comuna diferente o revisar sucursales disponibles para entrega inmediata.",
+      "severity": "success"
+    },
+    {
+      "messageid": "501890",
+      "messagebody": "&lt;h2 class='c-warning'&gt;No encontramos sucursales para la comuna seleccionada  &lt;/h2&gt; Intenta seleccionando una comuna diferente.",
+      "severity": "success"
+    },
+    {
+      "messageid": "501887",
+      "messagebody": "&lt;h2 class='c-warning'&gt;No encontramos sucursales para la comuna seleccionada  &lt;/h2&gt; Intenta seleccionando una comuna diferente o solo bloquea tu tarjeta para posteriormente crear una nueva en una sucursal disponible. Llama a nuestra Banca Telefónica al {0}",
+      "severity": "success"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+<div class="feature-base">
+  <header class="feature-base__header">
+    <p class="feature-base__eyebrow fw-sb c-info">Arquetipo Minerva</p>
+    <h1 class="fw-l c-brand-light">Ejemplo simple en página de inicio</h1>
+    <p class="c-gray feature-base__description">
+      Esta pantalla muestra una integración mínima con Minerva para que los equipos puedan reutilizarla al generar
+      nuevos microfronts desde este proyecto base.
+    </p>
+  </header>
+
+  <section class="feature-base__card">
+    <p class="feature-base__label fw-sb">Acciones del ejemplo</p>
+
+    <div class="feature-base__actions d-flex gap-4">
+      <bch-button text="Simular acción" class="btn-secondary" (clicked)="simulateAction()"></bch-button>
+      <bch-button text="Abrir modal Minerva" class="btn-primary" (clicked)="openModal()"></bch-button>
+    </div>
+
+    <div class="feature-base__status">
+      <bch-loading *ngIf="isLoading"></bch-loading>
+      <p *ngIf="!isLoading" class="c-gray mb-0">Últimas acciones ejecutadas: {{ actionCount }}</p>
+    </div>
+  </section>
+
+  <fenix-example></fenix-example>
+</div>

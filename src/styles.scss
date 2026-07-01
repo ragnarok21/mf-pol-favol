@@ -1,0 +1,194 @@
+div > mat-hint {
+  float: right;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+.mat-bch button,
+.cdk-overlay-container button,
+.mat-bch [type='button'],
+.cdk-overlay-container [type='button'],
+.mat-bch [type='reset'],
+.cdk-overlay-container [type='reset'],
+.mat-bch [type='submit'],
+.cdk-overlay-container [type='submit'] {
+  -webkit-appearance: none !important;
+}
+
+.line-broken-tooltip {
+  white-space: pre-line;
+}
+
+.boton-alreves {
+  margin: 0 !important;
+  .mat-button-wrapper {
+    flex-direction: row-reverse;
+    > i {
+      margin-left: 8px;
+      margin-right: 0 !important;
+    }
+  }
+}
+
+.boton-enviar {
+  margin-left: 0 !important;
+  
+  button {
+    width: 100%;
+    margin: 0 !important;
+  }
+}
+
+.mat-bch,
+.mat-bec {
+  .sin-objeciones,
+  .empty-state,
+  .success-state {
+    .bch-button .btn.custom-buttons {
+      transition-property: color, background-color, border-color !important;
+
+      @media screen and (min-width: 426px) {
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+        width: 350px;
+        justify-content: center;
+      }
+
+      @media screen and (min-width: 769px) {
+        padding-top: .375rem !important;
+        padding-bottom: .375rem !important;
+        width: initial;
+      }
+    }
+  }
+  .container-boton-enviar {
+    .bch-button .btn.boton-enviar {
+      transition-property: color, background-color, border-color !important;
+
+      @media screen and (min-width: 426px) {
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+        width: 280px;
+        justify-content: center;
+      }
+
+      @media screen and (min-width: 769px) {
+        padding-top: .375rem !important;
+        padding-bottom: .375rem !important;
+        width: initial;
+      }
+    }
+  }
+}
+
+.modal-errores-carga-documentos,
+.modal-confirmacion-envio-documentos {
+  .bch-common-modal__header button {
+    padding: 0 !important;
+    top: 0 !important;
+    right: 0 !important;
+    border: 0 !important;
+  }
+}
+
+.modal-errores-carga-documentos {
+  .bch-common-modal__footer > bch-button {
+    .bch-button .btn {
+      transition-property: color, background-color, border-color !important;
+      width: 100%;
+
+      @media screen and (min-width: 430px) {
+        padding-top: 14px !important;
+        padding-bottom: 14px !important;
+        width: 350px;
+        justify-content: center;
+      }
+
+      @media screen and (min-width: 769px) {
+        padding-top: .375rem !important;
+        padding-bottom: .375rem !important;
+        width: initial;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+      text-align: center;
+    }
+  };
+}
+
+.modal-confirmacion-envio-documentos {
+  .bch-common-modal__footer {
+    > bch-button {
+      .bch-button .btn {
+        transition-property: color, background-color, border-color !important;
+        
+        @media screen and (min-width: 430px) {
+          padding-top: 14px !important;
+          padding-bottom: 14px !important;
+          width: 350px;
+          justify-content: center;
+        }
+        
+        @media screen and (min-width: 769px) {
+          padding-top: .375rem !important;
+          padding-bottom: .375rem !important;
+          width: initial;
+        }
+      }
+      
+      @media screen and (max-width: 768px) {
+        width: 100%;
+        text-align: center;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+      flex-direction: column-reverse;
+    }
+  }
+}
+
+.container-boton-enviar {
+  text-align: center;
+
+  @media screen and (min-width: 769px) {
+    text-align: right;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .mat-bch .bch-button .btn.boton-alreves ,
+  .mat-bec .bch-button .btn.boton-alreves  {
+    padding: 0 !important
+  }
+}
+
+.modal-errores-carga-documentos,
+.modal-confirmacion-envio-documentos {
+  .bch-common-modal {
+    gap: 0 !important;
+  }
+  .bch-common-modal__header h1 {
+    margin: 0 !important;
+  }
+  .bch-common-modal__footer {
+    justify-content: center !important;
+  }
+}
+
+.cdk-overlay-pane.modal-container {
+  &.modal-errores-carga-documentos,
+  &.modal-confirmacion-envio-documentos {
+    height: auto !important;
+    width: calc(100% - 32px) !important;
+    max-width: 488px !important;
+  }
+}
+
+.modal-minerva-demo {
+  .bch-common-modal__footer {
+    justify-content: center !important;
+  }
+}
